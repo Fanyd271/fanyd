@@ -6,6 +6,8 @@
 .photo-wrap img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .hero-en { font: 400 clamp(2.8rem, 4.9vw, 4.5rem)/1.08 var(--font-serif); letter-spacing: -0.05em; color: var(--ink); }
 .hero-cn { margin-top: 11px; font-family: var(--font-cn); font-size: 1.5rem; letter-spacing: 0.16em; color: var(--ink-soft); }
+.hero-focus { font: 600 clamp(1.125rem, 1.65vw, 1.375rem)/1.35 var(--font-serif); color: var(--blue); text-wrap: balance; margin-bottom: 16px; }
+.hero-focus span { white-space: nowrap; }
 .hero-meta { max-width: 460px; font-size: 1rem; line-height: 1.8; color: var(--ink-soft); margin-bottom: 10px; }
 .hero-meta strong { color: var(--ink); font-weight: 550; }
 .hero-sub { font-size: 0.875rem; color: var(--muted); line-height: 1.9; }
